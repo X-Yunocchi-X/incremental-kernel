@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="End-to-End Open-Loop Tail Latency (Anti-Coordinated-Omission, 1,000,000 Samples/Point)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="418" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">端到端开环尾延迟（反协调遗漏，每速率 100 万样本）</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Ryzen 5 7500F（WSL2 Linux GCC 15.2，W_COMP K=1,024）| 含排队与调度尾延迟（对数坐标，ns/us/ms）</text>
+  <line x1="248.2" y1="74" x2="248.2" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="248.2" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">100 ns</text>
+  <line x1="375.6" y1="74" x2="375.6" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="375.6" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1 us</text>
+  <line x1="502.9" y1="74" x2="502.9" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="502.9" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">10 us</text>
+  <line x1="630.3" y1="74" x2="630.3" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="630.3" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">100 us</text>
+  <line x1="757.6" y1="74" x2="757.6" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="757.6" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1 ms</text>
+  <line x1="885.0" y1="74" x2="885.0" y2="368" stroke="#eaeef2" stroke-width="1"/>
+  <text x="885.0" y="386" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">10 ms</text>
+  <text x="198" y="97" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">单线程直连 @ 12 M/s</text>
+  <line x1="245.9" y1="92" x2="641.0" y2="92" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="245.9" y1="92" x2="533.6" y2="92" stroke="#0969da" stroke-width="4"/>
+  <line x1="533.6" y1="92" x2="635.1" y2="92" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="635.1" y1="92" x2="641.0" y2="92" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="245.9" cy="92" r="4.5" fill="#1a7f37"/>
+  <circle cx="533.6" cy="92" r="4.5" fill="#0969da"/>
+  <circle cx="635.1" cy="92" r="4.5" fill="#bc4c00"/>
+  <circle cx="641.0" cy="92" r="4.5" fill="#cf222e"/>
+  <text x="214" y="112" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 96ns | P99 17.4us | P99.9 109.0us | P99.99 121.4us</text>
+  <text x="198" y="142" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">模式 3 (4W) @ 10 M/s</text>
+  <line x1="242.0" y1="137" x2="642.4" y2="137" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="242.0" y1="137" x2="522.5" y2="137" stroke="#0969da" stroke-width="4"/>
+  <line x1="522.5" y1="137" x2="632.6" y2="137" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="632.6" y1="137" x2="642.4" y2="137" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="242.0" cy="137" r="4.5" fill="#1a7f37"/>
+  <circle cx="522.5" cy="137" r="4.5" fill="#0969da"/>
+  <circle cx="632.6" cy="137" r="4.5" fill="#bc4c00"/>
+  <circle cx="642.4" cy="137" r="4.5" fill="#cf222e"/>
+  <text x="214" y="157" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 89ns | P99 14.3us | P99.9 104.3us | P99.99 124.4us</text>
+  <text x="198" y="187" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">模式 3 (4W) @ 30 M/s</text>
+  <line x1="283.9" y1="182" x2="649.1" y2="182" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="283.9" y1="182" x2="576.7" y2="182" stroke="#0969da" stroke-width="4"/>
+  <line x1="576.7" y1="182" x2="640.6" y2="182" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="640.6" y1="182" x2="649.1" y2="182" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="283.9" cy="182" r="4.5" fill="#1a7f37"/>
+  <circle cx="576.7" cy="182" r="4.5" fill="#0969da"/>
+  <circle cx="640.6" cy="182" r="4.5" fill="#bc4c00"/>
+  <circle cx="649.1" cy="182" r="4.5" fill="#cf222e"/>
+  <text x="214" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 191ns | P99 37.9us | P99.9 120.5us | P99.99 140.5us</text>
+  <text x="198" y="232" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">模式 3 (4W) @ 55 M/s</text>
+  <line x1="475.5" y1="227" x2="657.7" y2="227" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="475.5" y1="227" x2="578.6" y2="227" stroke="#0969da" stroke-width="4"/>
+  <line x1="578.6" y1="227" x2="643.3" y2="227" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="643.3" y1="227" x2="657.7" y2="227" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="475.5" cy="227" r="4.5" fill="#1a7f37"/>
+  <circle cx="578.6" cy="227" r="4.5" fill="#0969da"/>
+  <circle cx="643.3" cy="227" r="4.5" fill="#bc4c00"/>
+  <circle cx="657.7" cy="227" r="4.5" fill="#cf222e"/>
+  <text x="214" y="247" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 6.1us | P99 39.3us | P99.9 126.5us | P99.99 164.2us</text>
+  <text x="198" y="277" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">模式 1 (1D+3W) @ 10 M/s</text>
+  <line x1="472.2" y1="272" x2="656.7" y2="272" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="472.2" y1="272" x2="592.1" y2="272" stroke="#0969da" stroke-width="4"/>
+  <line x1="592.1" y1="272" x2="640.8" y2="272" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="640.8" y1="272" x2="656.7" y2="272" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="472.2" cy="272" r="4.5" fill="#1a7f37"/>
+  <circle cx="592.1" cy="272" r="4.5" fill="#0969da"/>
+  <circle cx="640.8" cy="272" r="4.5" fill="#bc4c00"/>
+  <circle cx="656.7" cy="272" r="4.5" fill="#cf222e"/>
+  <text x="214" y="292" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 5.7us | P99 50.2us | P99.9 120.9us | P99.99 161.3us</text>
+  <text x="198" y="322" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">模式 1 (1D+3W) @ 15 M/s</text>
+  <line x1="489.2" y1="317" x2="866.5" y2="317" stroke="#d0d7de" stroke-width="4" stroke-linecap="round"/>
+  <line x1="489.2" y1="317" x2="651.2" y2="317" stroke="#0969da" stroke-width="4"/>
+  <line x1="651.2" y1="317" x2="858.1" y2="317" stroke="#bc4c00" stroke-width="4"/>
+  <line x1="858.1" y1="317" x2="866.5" y2="317" stroke="#cf222e" stroke-width="4"/>
+  <circle cx="489.2" cy="317" r="4.5" fill="#1a7f37"/>
+  <circle cx="651.2" cy="317" r="4.5" fill="#0969da"/>
+  <circle cx="858.1" cy="317" r="4.5" fill="#bc4c00"/>
+  <circle cx="866.5" cy="317" r="4.5" fill="#cf222e"/>
+  <text x="214" y="337" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P95 7.8us | P99 145.9us | P99.9 6.15ms | P99.99 7.16ms</text>
+  <circle cx="240" cy="404" r="4.5" fill="#1a7f37"/>
+  <text x="250" y="408" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P95</text>
+  <circle cx="375" cy="404" r="4.5" fill="#0969da"/>
+  <text x="385" y="408" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P99</text>
+  <circle cx="510" cy="404" r="4.5" fill="#bc4c00"/>
+  <text x="520" y="408" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P99.9</text>
+  <circle cx="645" cy="404" r="4.5" fill="#cf222e"/>
+  <text x="655" y="408" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P99.99（100 万样本）</text>
+</svg>

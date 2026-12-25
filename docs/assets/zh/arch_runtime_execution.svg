@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340" role="img" aria-label="Runtime Execution Modes: Single-Thread, Key-Sharded Dispatcher &amp; Direct Sharding">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="338" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">运行时执行模式：单线程、中心分片调度与上游直连分片</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">确定性静态 key 归属（worker = key % W，local_key = key / W）；内核热路径零锁零原子操作</text>
+  <rect x="24" y="78" width="296" height="238" rx="7" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.3"/>
+  <text x="36" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">单线程模式（基线）</text>
+  <text x="36" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1 核  |  0 队列  |  0 原子操作</text>
+  <text x="36" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="36" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Caller -&gt; kernel.on_batch&lt;4&gt;(</text>
+  <text x="36" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">              events, n, on_read)</text>
+  <text x="36" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="36" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 事件感知软件预取 (dist=4)</text>
+  <text x="36" y="213" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 可选 Linux 透明大页 (&gt;= 2 MiB)</text>
+  <text x="36" y="229" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 可选跨窗口 AVX2 向量化</text>
+  <text x="36" y="245" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 单事件延迟最低，无跨核</text>
+  <text x="36" y="261" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  cross-core cacheline transfer</text>
+  <text x="36" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="36" y="293" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">适用场景：K &lt;= 4096 且单核</text>
+  <text x="36" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">吞吐已满足需求</text>
+  <rect x="342" y="78" width="296" height="238" rx="7" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.3"/>
+  <text x="354" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">模式 1：中心分发器 + SPSC</text>
+  <text x="354" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1+W 核 | 未分片实时流</text>
+  <text x="354" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="354" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">未分片事件流 -&gt; 分发器</text>
+  <text x="354" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  -&gt; [SPSC Ring 0] -&gt; Worker 0</text>
+  <text x="354" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  -&gt; [SPSC Ring 1] -&gt; Worker 1</text>
+  <text x="354" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  -&gt; [SPSC Ring W] -&gt; Worker W</text>
+  <text x="354" y="213" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  &lt;- Out SPSC Rings &lt;- Results</text>
+  <text x="354" y="229" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="354" y="245" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 机会批处理 (batch=32)</text>
+  <text x="354" y="261" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 按 key 异步或全局保序</text>
+  <text x="354" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 无锁有界 SPSC 队列</text>
+  <text x="354" y="293" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 轻量内核下分发器上限约</text>
+  <text x="354" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  on very light kernels (W_COMP)</text>
+  <rect x="660" y="78" width="296" height="238" rx="7" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.3"/>
+  <text x="672" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">模式 2 / 模式 3：上游已分片</text>
+  <text x="672" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">W 核 | 上游分片流</text>
+  <text x="672" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="672" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">模式 2 (DirectShardedWorker)：</text>
+  <text x="672" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  Shard Producer i -&gt; SPSC -&gt; W_i</text>
+  <text x="672" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  (decouples I/O &amp; compute threads)</text>
+  <text x="672" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="672" y="213" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">模式 3 (DirectShardRuntime)：</text>
+  <text x="672" y="229" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  Shard Thread i -&gt; Kernel_i()</text>
+  <text x="672" y="245" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  (zero queues, zero Dispatcher)</text>
+  <text x="672" y="261" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="672" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• 接近线性的多核扩展</text>
+  <text x="672" y="293" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  (W_COMP 6C: 469.5 M ev/s,</text>
+  <text x="672" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">   HFT_MICRO_V2 6C: 195.5 M ev/s)</text>
+</svg>

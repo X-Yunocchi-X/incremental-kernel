@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="310" viewBox="0 0 980 310" role="img" aria-label="AOT Compilation Pipeline: Declarative Graph to Standalone C++17 Kernel">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="308" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">AOT 编译管线：从声明式计算图到独立 C++17 内核</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">离线 Python 前端与优化器；生成的 C++17 代码无 Python / Rust / 第三方运行时依赖</text>
+  <rect x="24" y="82" width="172" height="108" rx="7" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.3"/>
+  <text x="36" y="103" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">1. Python 前端</text>
+  <text x="36" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">事件 / 字段 / 窗口声明</text>
+  <text x="36" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">latest() / sample_on()</text>
+  <text x="36" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">ReadPolicy 与频率提示</text>
+  <line x1="196" y1="136.0" x2="212" y2="136.0" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="214" y="82" width="172" height="108" rx="7" fill="#ddf4ff" stroke="#0969da" stroke-width="1.3"/>
+  <text x="226" y="103" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">2. 不可变中间表示 (IR)</text>
+  <text x="226" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">带类型 DAG + 静态校验</text>
+  <text x="226" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">主动触发与被动采样边</text>
+  <text x="226" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">NaN 传播与预热语义</text>
+  <line x1="386" y1="136.0" x2="402" y2="136.0" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="404" y="82" width="172" height="108" rx="7" fill="#fbefff" stroke="#8250df" stroke-width="1.3"/>
+  <text x="416" y="103" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">3. 逻辑优化 Pass</text>
+  <text x="416" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">死代码消除 + 语义 CSE</text>
+  <text x="416" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">代数化简与结合律折叠</text>
+  <text x="416" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">可选 Egglog + HiGHS</text>
+  <line x1="576" y1="136.0" x2="592" y2="136.0" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="594" y="82" width="172" height="108" rx="7" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.3"/>
+  <text x="606" y="103" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">4. 联合状态规划</text>
+  <text x="606" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">共享环形缓冲与游标</text>
+  <text x="606" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">共享矩状态与极值队列</text>
+  <text x="606" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">AUTO 策略与 AVX2 打包</text>
+  <line x1="766" y1="136.0" x2="782" y2="136.0" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="784" y="82" width="172" height="108" rx="7" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.3"/>
+  <text x="796" y="103" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">5. C++17 AOT 代码生成</text>
+  <text x="796" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">零依赖独立头文件 (.hpp)</text>
+  <text x="796" y="137" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">HotColdSplit + THP</text>
+  <text x="796" y="153" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">on_batch&lt;PfDist&gt;()</text>
+  <rect x="24" y="214" width="932" height="74" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+  <text x="36" y="235" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">独立 C++17 执行目标（GCC / Clang / MSVC -O3 或 /O2 -march=native 编译）</text>
+  <text x="36" y="253" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">runtime/ik_primitives.hpp（环形缓冲、滚动求和、移位矩、单调队列、EMA、NaN 掩码）</text>
+  <text x="36" y="269" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">runtime/ik_simd.hpp（AVX2） |  runtime/ik_memory.hpp（THP 内存） |  runtime/ik_sharded_executor.hpp（分片执行）</text>
+  <line x1="870.0" y1="190" x2="870.0" y2="212" stroke="#1a7f37" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>

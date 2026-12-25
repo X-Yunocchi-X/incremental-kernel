@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-label="Real NASDAQ TotalView-ITCH 5.0 Single-Thread Throughput (K=1,024, read_every=16)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="466" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">真实 NASDAQ ITCH 5.0 单线程吞吐量（K=1,024，read_every=16）</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Ryzen 5 7500F | 400 万条连续交易时段事件（2019-12-30）；最优配置在 [2M,4M) 验证集复测（严格 IEEE-754 浮点）</text>
+  <line x1="290.0" y1="74" x2="290.0" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="290.0" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">0</text>
+  <line x1="391.6" y1="74" x2="391.6" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="391.6" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">30</text>
+  <line x1="493.2" y1="74" x2="493.2" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="493.2" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">60</text>
+  <line x1="594.8" y1="74" x2="594.8" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="594.8" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">90</text>
+  <line x1="696.5" y1="74" x2="696.5" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="696.5" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">120</text>
+  <line x1="798.1" y1="74" x2="798.1" y2="432" stroke="#eaeef2" stroke-width="1"/>
+  <text x="798.1" y="450" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">150</text>
+  <text x="24" y="86" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">W_COMP（25 维输出，窗口 [10, 50, 200]）</text>
+  <text x="280" y="115" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1f2328">IK 最优配置（严格 FP，GCC 15 LTO）</text>
+  <rect x="290" y="102" width="483.7" height="18" rx="3" fill="#0e7490"/>
+  <text x="781.7" y="115" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">142.8 M/s (7.00 ns)</text>
+  <text x="280" y="141" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">IK 基线（AUTO+冷热分离+预取，MSVC）</text>
+  <rect x="290" y="128" width="406.9" height="18" rx="3" fill="#0969da"/>
+  <text x="704.9" y="141" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">120.1 M/s (8.32 ns)</text>
+  <text x="280" y="167" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">手写 C++（相同原语）</text>
+  <rect x="290" y="154" width="356.8" height="18" rx="3" fill="#1a7f37"/>
+  <text x="654.8" y="167" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">105.3 M/s (9.49 ns)</text>
+  <text x="280" y="193" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">Wingfoil 融合编译版 (nitro!)</text>
+  <rect x="290" y="180" width="94.0" height="18" rx="3" fill="#bc4c00"/>
+  <text x="392.0" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">27.8 M/s (36.02 ns)</text>
+  <text x="280" y="219" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">Wingfoil 融合解释版</text>
+  <rect x="290" y="206" width="34.6" height="18" rx="3" fill="#6e7781"/>
+  <text x="332.6" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">10.2 M/s (98.00 ns)</text>
+  <text x="24" y="248" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">HFT_MICRO_V2（29 维输出，窗口 [8, 32, 128]）</text>
+  <text x="280" y="277" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1f2328">IK 最优配置（严格 FP，Clang 21 Simd3）</text>
+  <rect x="290" y="264" width="252.6" height="18" rx="3" fill="#0e7490"/>
+  <text x="550.6" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">74.6 M/s (13.41 ns)</text>
+  <text x="280" y="303" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">IK 基线（AUTO+冷热分离+预取，MSVC）</text>
+  <rect x="290" y="290" width="163.4" height="18" rx="3" fill="#0969da"/>
+  <text x="461.4" y="303" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">48.2 M/s (20.73 ns)</text>
+  <text x="280" y="329" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">手写 C++（相同原语）</text>
+  <rect x="290" y="316" width="152.7" height="18" rx="3" fill="#1a7f37"/>
+  <text x="450.7" y="329" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">45.1 M/s (22.18 ns)</text>
+  <text x="280" y="355" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">Wingfoil 融合编译版 (nitro!)</text>
+  <rect x="290" y="342" width="78.9" height="18" rx="3" fill="#bc4c00"/>
+  <text x="376.9" y="355" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">23.3 M/s (42.95 ns)</text>
+  <text x="280" y="381" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">Wingfoil 组合编译版</text>
+  <rect x="290" y="368" width="45.5" height="18" rx="3" fill="#8250df"/>
+  <text x="343.5" y="381" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">13.4 M/s (74.48 ns)</text>
+  <text x="280" y="407" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#1f2328">Wingfoil 组合解释版</text>
+  <rect x="290" y="394" width="21.9" height="18" rx="3" fill="#6e7781"/>
+  <text x="319.9" y="407" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#1f2328">6.5 M/s (154.50 ns)</text>
+  <text x="552.5" y="464" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#57606a">稳态吞吐量（百万事件/秒，越高越好；括号内为单事件耗时）</text>
+</svg>

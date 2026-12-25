@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="350" viewBox="0 0 980 350" role="img" aria-label="Asynchronous Event Triggering, Passive Sampling &amp; Joint State Sharing">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="348" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">Asynchronous Event Triggering, Passive Sampling &amp; Joint State Sharing</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Strict separation of active triggers vs passive cross-event reads; per-key dense indexing with Hot/Cold state split</text>
+  <rect x="24" y="78" width="200" height="96" rx="7" fill="#ddf4ff" stroke="#0969da" stroke-width="1.3"/>
+  <text x="36" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">Quote Event (High Freq)</text>
+  <text x="36" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">on_quote(key, bid, ask,</text>
+  <text x="36" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">         bid_qty, ask_qty)</text>
+  <text x="36" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Active: mid, spread, imb</text>
+  <text x="36" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Sets dirty |= QUOTE_MASK</text>
+  <rect x="24" y="204" width="200" height="112" rx="7" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.3"/>
+  <text x="36" y="225" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">Trade Event (Burst Freq)</text>
+  <text x="36" y="243" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">on_trade(key, px, qty, side)</text>
+  <text x="36" y="259" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Passive: sample_on(trade,</text>
+  <text x="36" y="275" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">         mid.latest())</text>
+  <text x="36" y="291" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Sets dirty |= TRADE_MASK</text>
+  <text x="36" y="307" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Advances Trade RingCursor</text>
+  <rect x="274" y="78" width="340" height="108" rx="7" fill="#ddf4ff" stroke="#0969da" stroke-width="1.3"/>
+  <text x="286" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">HotState[key] (Frequent Access)</text>
+  <text x="286" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Scalar fields &amp; latest_mid snapshot</text>
+  <text x="286" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Dirty Bitmask (uint64_t) + Quote EMAs</text>
+  <text x="286" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Optional Quote Rolling State (e.g. HFT_MICRO_V2)</text>
+  <text x="286" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Prefetched via prefetch_rw(&amp;hot_[next_key])</text>
+  <rect x="274" y="204" width="340" height="122" rx="7" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.3"/>
+  <text x="286" y="225" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">ColdState[key] (Large Window State)</text>
+  <text x="286" y="243" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1x Shared RingCursor&lt;W_max&gt; per WindowFamily</text>
+  <text x="286" y="259" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">1x Shared RingBuffer&lt;double, W_max&gt; per Expr</text>
+  <text x="286" y="275" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Shared ShiftedMoments (Mean + Var + Stddev)</text>
+  <text x="286" y="291" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">SharedMonoDeque / MonoDeque + RollingNanMask</text>
+  <text x="286" y="307" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">Optional VectorShiftedMoments (AVX2 4-wide)</text>
+  <rect x="664" y="78" width="292" height="248" rx="7" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.3"/>
+  <text x="676" y="99" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2328">Readout &amp; Static Materialization</text>
+  <text x="676" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">read_features(key, double* out):</text>
+  <text x="676" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="676" y="149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• Eager: precomputed on trigger,</text>
+  <text x="676" y="165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  O(1) direct copy at read time</text>
+  <text x="676" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="676" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• Deferred: computed on demand</text>
+  <text x="676" y="213" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  from shared state + snapshots</text>
+  <text x="676" y="229" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="676" y="245" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• LazyCached: checked per CacheGroup</text>
+  <text x="676" y="261" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  if (dirty &amp; MASK) recompute_group()</text>
+  <text x="676" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a"></text>
+  <text x="676" y="293" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">• ReadPolicy.AUTO: static cost model</text>
+  <text x="676" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">  using declared event &amp; read freqs</text>
+  <line x1="224" y1="126" x2="272" y2="126" stroke="#0969da" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="224" y1="260" x2="272" y2="260" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 380 186 L 380 202" stroke="#0969da" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrow-blue)"/>
+  <text x="388" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#0969da">passive latest_mid</text>
+  <line x1="614" y1="132" x2="662" y2="132" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="614" y1="260" x2="662" y2="260" stroke="#6e7781" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.obj
+*.o
+*.exe
+*.a
+*.lib
+*.so
+*.dll
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

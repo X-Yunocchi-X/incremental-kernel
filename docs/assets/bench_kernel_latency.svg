@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="Pure Kernel Per-Event Processing Latency (Calibrated Hardware TSC, Zero Queuing)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7781"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="438" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="24" y="32" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">Pure Kernel Per-Event Processing Latency (Calibrated Hardware TSC, Zero Queuing)</text>
+  <text x="24" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Ryzen 5 7500F (Pinned Core 0, 0 migrations, 300k-399k individual events) | Raw latency incl. 20.0 ns lfence+rdtsc overhead (unsubtracted)</text>
+  <line x1="235.0" y1="74" x2="235.0" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="235.0" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">0 ns</text>
+  <line x1="343.3" y1="74" x2="343.3" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="343.3" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">100 ns</text>
+  <line x1="451.7" y1="74" x2="451.7" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="451.7" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">200 ns</text>
+  <line x1="560.0" y1="74" x2="560.0" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="560.0" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">300 ns</text>
+  <line x1="668.3" y1="74" x2="668.3" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="668.3" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">400 ns</text>
+  <line x1="776.7" y1="74" x2="776.7" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="776.7" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">500 ns</text>
+  <line x1="885.0" y1="74" x2="885.0" y2="388" stroke="#eaeef2" stroke-width="1"/>
+  <text x="885.0" y="406" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#57606a">600 ns</text>
+  <text x="223" y="97" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">W_COMP: Quote-only Update</text>
+  <line x1="235" y1="92" x2="310.8" y2="92" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="256.7" y1="92" x2="267.5" y2="92" stroke="#0e7490" stroke-width="5"/>
+  <line x1="267.5" y1="92" x2="267.5" y2="92" stroke="#0969da" stroke-width="5"/>
+  <line x1="267.5" y1="92" x2="310.8" y2="92" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="256.7" cy="92" r="4.5" fill="#1a7f37"/>
+  <circle cx="267.5" cy="92" r="4.5" fill="#0e7490"/>
+  <circle cx="267.5" cy="92" r="4.5" fill="#0969da"/>
+  <circle cx="310.8" cy="92" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="111" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 20 | P95 30 | P99 30 | P99.9 70 ns</text>
+  <text x="223" y="140" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">W_COMP: Mixed Stream (r=16)</text>
+  <line x1="235" y1="135" x2="625.0" y2="135" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="256.7" y1="135" x2="310.8" y2="135" stroke="#0e7490" stroke-width="5"/>
+  <line x1="310.8" y1="135" x2="397.5" y2="135" stroke="#0969da" stroke-width="5"/>
+  <line x1="397.5" y1="135" x2="625.0" y2="135" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="256.7" cy="135" r="4.5" fill="#1a7f37"/>
+  <circle cx="310.8" cy="135" r="4.5" fill="#0e7490"/>
+  <circle cx="397.5" cy="135" r="4.5" fill="#0969da"/>
+  <circle cx="625.0" cy="135" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="154" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 20 | P95 70 | P99 150 | P99.9 360 ns</text>
+  <text x="223" y="183" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">W_COMP: Read-only (25 outs)</text>
+  <line x1="235" y1="178" x2="408.3" y2="178" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="289.2" y1="178" x2="310.8" y2="178" stroke="#0e7490" stroke-width="5"/>
+  <line x1="310.8" y1="178" x2="321.7" y2="178" stroke="#0969da" stroke-width="5"/>
+  <line x1="321.7" y1="178" x2="408.3" y2="178" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="289.2" cy="178" r="4.5" fill="#1a7f37"/>
+  <circle cx="310.8" cy="178" r="4.5" fill="#0e7490"/>
+  <circle cx="321.7" cy="178" r="4.5" fill="#0969da"/>
+  <circle cx="408.3" cy="178" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 50 | P95 70 | P99 80 | P99.9 160 ns</text>
+  <text x="223" y="226" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">W_COMP: Update + Read</text>
+  <line x1="235" y1="221" x2="830.9" y2="221" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="278.3" y1="221" x2="343.3" y2="221" stroke="#0e7490" stroke-width="5"/>
+  <line x1="343.3" y1="221" x2="516.7" y2="221" stroke="#0969da" stroke-width="5"/>
+  <line x1="516.7" y1="221" x2="830.9" y2="221" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="278.3" cy="221" r="4.5" fill="#1a7f37"/>
+  <circle cx="343.3" cy="221" r="4.5" fill="#0e7490"/>
+  <circle cx="516.7" cy="221" r="4.5" fill="#0969da"/>
+  <circle cx="830.9" cy="221" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 40 | P95 100 | P99 260 | P99.9 550 ns</text>
+  <text x="223" y="269" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">W_COMP: Trade-only Update</text>
+  <line x1="235" y1="264" x2="711.7" y2="264" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="300.0" y1="264" x2="386.7" y2="264" stroke="#0e7490" stroke-width="5"/>
+  <line x1="386.7" y1="264" x2="516.7" y2="264" stroke="#0969da" stroke-width="5"/>
+  <line x1="516.7" y1="264" x2="711.7" y2="264" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="300.0" cy="264" r="4.5" fill="#1a7f37"/>
+  <circle cx="386.7" cy="264" r="4.5" fill="#0e7490"/>
+  <circle cx="516.7" cy="264" r="4.5" fill="#0969da"/>
+  <circle cx="711.7" cy="264" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="283" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 60 | P95 140 | P99 260 | P99.9 440 ns</text>
+  <text x="223" y="312" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">HFT_MICRO_V2: Mixed (r=16)</text>
+  <line x1="235" y1="307" x2="603.3" y2="307" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="267.5" y1="307" x2="310.8" y2="307" stroke="#0e7490" stroke-width="5"/>
+  <line x1="310.8" y1="307" x2="386.7" y2="307" stroke="#0969da" stroke-width="5"/>
+  <line x1="386.7" y1="307" x2="603.3" y2="307" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="267.5" cy="307" r="4.5" fill="#1a7f37"/>
+  <circle cx="310.8" cy="307" r="4.5" fill="#0e7490"/>
+  <circle cx="386.7" cy="307" r="4.5" fill="#0969da"/>
+  <circle cx="603.3" cy="307" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="326" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 30 | P95 70 | P99 140 | P99.9 340 ns</text>
+  <text x="223" y="355" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">Alpha158 (44/158): Bar + Read</text>
+  <line x1="235" y1="350" x2="657.5" y2="350" stroke="#eaeef2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="440.8" y1="350" x2="495.0" y2="350" stroke="#0e7490" stroke-width="5"/>
+  <line x1="495.0" y1="350" x2="516.7" y2="350" stroke="#0969da" stroke-width="5"/>
+  <line x1="516.7" y1="350" x2="657.5" y2="350" stroke="#bc4c00" stroke-width="5"/>
+  <circle cx="440.8" cy="350" r="4.5" fill="#1a7f37"/>
+  <circle cx="495.0" cy="350" r="4.5" fill="#0e7490"/>
+  <circle cx="516.7" cy="350" r="4.5" fill="#0969da"/>
+  <circle cx="657.5" cy="350" r="4.5" fill="#bc4c00"/>
+  <text x="239" y="369" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" fill="#57606a">P50 190 | P95 240 | P99 260 | P99.9 390 ns</text>
+  <circle cx="240" cy="424" r="4.5" fill="#1a7f37"/>
+  <text x="250" y="428" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P50</text>
+  <circle cx="375" cy="424" r="4.5" fill="#0e7490"/>
+  <text x="385" y="428" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P95</text>
+  <circle cx="510" cy="424" r="4.5" fill="#0969da"/>
+  <text x="520" y="428" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P99</text>
+  <circle cx="645" cy="424" r="4.5" fill="#bc4c00"/>
+  <text x="655" y="428" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2328">P99.9 (Pure Kernel)</text>
+</svg>
